@@ -1,19 +1,20 @@
 {
-  "id": "leer-plantaardig-gelooid-2mm-graveren-co2-80w",
-  "material": "Leer (plantaardig gelooid)",
+  "id": "acrylaat-gegoten-3mm-graveren-vector-co2-80w",
+  "material": "Acrylaat (gegoten)",
   "synonyms": [
-    "leather",
-    "veg-tan"
+    "plexiglas",
+    "PMMA",
+    "cast acrylic"
   ],
-  "thickness_mm": 2,
-  "operation": "graveren",
+  "thickness_mm": 3,
+  "operation": "graveren-vector",
   "machine": {
     "laser_type": "co2-glass",
     "power_watt": 80,
     "lens_mm": 50.8
   },
   "speed_mm_s": 300,
-  "power_percent": 18,
+  "power_percent": 25,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,

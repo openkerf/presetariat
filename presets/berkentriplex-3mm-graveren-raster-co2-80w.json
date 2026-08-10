@@ -1,19 +1,19 @@
 {
-  "id": "rubber-lasergraveerbaar-2p3mm-rasteren-co2-80w",
-  "material": "Rubber (lasergraveerbaar)",
+  "id": "berkentriplex-3mm-graveren-raster-co2-80w",
+  "material": "Berkentriplex",
   "synonyms": [
-    "laser rubber",
-    "stempelrubber"
+    "berken multiplex",
+    "birch plywood"
   ],
-  "thickness_mm": 2.3,
-  "operation": "rasteren",
+  "thickness_mm": 3,
+  "operation": "graveren-raster",
   "machine": {
     "laser_type": "co2-glass",
     "power_watt": 80,
     "lens_mm": 50.8
   },
-  "speed_mm_s": 200,
-  "power_percent": 60,
+  "speed_mm_s": 350,
+  "power_percent": 25,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,

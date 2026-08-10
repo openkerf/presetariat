@@ -28,7 +28,7 @@
       "description": "Andere namen voor hetzelfde materiaal, zodat zoeken in beide talen werkt."
     },
     "thickness_mm": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
-    "operation": { "enum": ["snijden", "graveren", "rasteren", "markeren"] },
+    "operation": { "enum": ["snijden", "graveren-vector", "graveren-raster", "markeren"] },
     "machine": {
       "type": "object",
       "additionalProperties": false,

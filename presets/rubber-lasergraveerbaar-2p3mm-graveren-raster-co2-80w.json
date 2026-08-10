@@ -1,19 +1,19 @@
 {
-  "id": "steen-leisteen-graveren-co2-80w",
-  "material": "Steen (leisteen)",
+  "id": "rubber-lasergraveerbaar-2p3mm-graveren-raster-co2-80w",
+  "material": "Rubber (lasergraveerbaar)",
   "synonyms": [
-    "slate",
-    "leisteen"
+    "laser rubber",
+    "stempelrubber"
   ],
-  "thickness_mm": null,
-  "operation": "graveren",
+  "thickness_mm": 2.3,
+  "operation": "graveren-raster",
   "machine": {
     "laser_type": "co2-glass",
     "power_watt": 80,
     "lens_mm": 50.8
   },
-  "speed_mm_s": 250,
-  "power_percent": 45,
+  "speed_mm_s": 200,
+  "power_percent": 60,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,

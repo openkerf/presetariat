@@ -1,20 +1,19 @@
 {
-  "id": "acrylaat-gegoten-3mm-graveren-co2-80w",
-  "material": "Acrylaat (gegoten)",
+  "id": "massief-eiken-6mm-graveren-vector-co2-80w",
+  "material": "Massief eiken",
   "synonyms": [
-    "plexiglas",
-    "PMMA",
-    "cast acrylic"
+    "oak",
+    "eikenhout"
   ],
-  "thickness_mm": 3,
-  "operation": "graveren",
+  "thickness_mm": 6,
+  "operation": "graveren-vector",
   "machine": {
     "laser_type": "co2-glass",
     "power_watt": 80,
     "lens_mm": 50.8
   },
-  "speed_mm_s": 300,
-  "power_percent": 25,
+  "speed_mm_s": 180,
+  "power_percent": 30,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,

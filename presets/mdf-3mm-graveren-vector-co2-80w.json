@@ -1,19 +1,18 @@
 {
-  "id": "berkentriplex-3mm-rasteren-co2-80w",
-  "material": "Berkentriplex",
+  "id": "mdf-3mm-graveren-vector-co2-80w",
+  "material": "MDF",
   "synonyms": [
-    "berken multiplex",
-    "birch plywood"
+    "medium density fibreboard"
   ],
   "thickness_mm": 3,
-  "operation": "rasteren",
+  "operation": "graveren-vector",
   "machine": {
     "laser_type": "co2-glass",
     "power_watt": 80,
     "lens_mm": 50.8
   },
-  "speed_mm_s": 350,
-  "power_percent": 25,
+  "speed_mm_s": 220,
+  "power_percent": 22,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,

@@ -1,19 +1,19 @@
 {
-  "id": "massief-eiken-6mm-graveren-co2-80w",
-  "material": "Massief eiken",
+  "id": "leer-plantaardig-gelooid-2mm-graveren-vector-co2-80w",
+  "material": "Leer (plantaardig gelooid)",
   "synonyms": [
-    "oak",
-    "eikenhout"
+    "leather",
+    "veg-tan"
   ],
-  "thickness_mm": 6,
-  "operation": "graveren",
+  "thickness_mm": 2,
+  "operation": "graveren-vector",
   "machine": {
     "laser_type": "co2-glass",
     "power_watt": 80,
     "lens_mm": 50.8
   },
-  "speed_mm_s": 180,
-  "power_percent": 30,
+  "speed_mm_s": 300,
+  "power_percent": 18,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,

@@ -1,18 +1,19 @@
 {
-  "id": "mdf-3mm-graveren-co2-80w",
-  "material": "MDF",
+  "id": "steen-leisteen-graveren-vector-co2-80w",
+  "material": "Steen (leisteen)",
   "synonyms": [
-    "medium density fibreboard"
+    "slate",
+    "leisteen"
   ],
-  "thickness_mm": 3,
-  "operation": "graveren",
+  "thickness_mm": null,
+  "operation": "graveren-vector",
   "machine": {
     "laser_type": "co2-glass",
     "power_watt": 80,
     "lens_mm": 50.8
   },
-  "speed_mm_s": 220,
-  "power_percent": 22,
+  "speed_mm_s": 250,
+  "power_percent": 45,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,

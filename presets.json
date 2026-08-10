@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "96822d323dd8",
+  "version": "5d31d8986fb7",
   "count": 26,
   "presets": [
     {
@@ -30,7 +30,7 @@
       "verified": false
     },
     {
-      "id": "acrylaat-gegoten-3mm-graveren-co2-80w",
+      "id": "acrylaat-gegoten-3mm-graveren-vector-co2-80w",
       "material": "Acrylaat (gegoten)",
       "synonyms": [
         "plexiglas",
@@ -38,7 +38,7 @@
         "cast acrylic"
       ],
       "thickness_mm": 3,
-      "operation": "graveren",
+      "operation": "graveren-vector",
       "machine": {
         "laser_type": "co2-glass",
         "power_watt": 80,
@@ -138,21 +138,21 @@
       "verified": false
     },
     {
-      "id": "berkentriplex-3mm-graveren-co2-80w",
+      "id": "berkentriplex-3mm-graveren-raster-co2-80w",
       "material": "Berkentriplex",
       "synonyms": [
         "berken multiplex",
         "birch plywood"
       ],
       "thickness_mm": 3,
-      "operation": "graveren",
+      "operation": "graveren-raster",
       "machine": {
         "laser_type": "co2-glass",
         "power_watt": 80,
         "lens_mm": 50.8
       },
-      "speed_mm_s": 250,
-      "power_percent": 20,
+      "speed_mm_s": 350,
+      "power_percent": 25,
       "passes": 1,
       "air_assist": true,
       "focus_offset_mm": 0,
@@ -164,21 +164,21 @@
       "verified": false
     },
     {
-      "id": "berkentriplex-3mm-rasteren-co2-80w",
+      "id": "berkentriplex-3mm-graveren-vector-co2-80w",
       "material": "Berkentriplex",
       "synonyms": [
         "berken multiplex",
         "birch plywood"
       ],
       "thickness_mm": 3,
-      "operation": "rasteren",
+      "operation": "graveren-vector",
       "machine": {
         "laser_type": "co2-glass",
         "power_watt": 80,
         "lens_mm": 50.8
       },
-      "speed_mm_s": 350,
-      "power_percent": 25,
+      "speed_mm_s": 250,
+      "power_percent": 20,
       "passes": 1,
       "air_assist": true,
       "focus_offset_mm": 0,
@@ -369,14 +369,14 @@
       "verified": false
     },
     {
-      "id": "leer-plantaardig-gelooid-2mm-graveren-co2-80w",
+      "id": "leer-plantaardig-gelooid-2mm-graveren-vector-co2-80w",
       "material": "Leer (plantaardig gelooid)",
       "synonyms": [
         "leather",
         "veg-tan"
       ],
       "thickness_mm": 2,
-      "operation": "graveren",
+      "operation": "graveren-vector",
       "machine": {
         "laser_type": "co2-glass",
         "power_watt": 80,
@@ -421,14 +421,14 @@
       "verified": false
     },
     {
-      "id": "massief-eiken-6mm-graveren-co2-80w",
+      "id": "massief-eiken-6mm-graveren-vector-co2-80w",
       "material": "Massief eiken",
       "synonyms": [
         "oak",
         "eikenhout"
       ],
       "thickness_mm": 6,
-      "operation": "graveren",
+      "operation": "graveren-vector",
       "machine": {
         "laser_type": "co2-glass",
         "power_watt": 80,
@@ -473,13 +473,13 @@
       "verified": false
     },
     {
-      "id": "mdf-3mm-graveren-co2-80w",
+      "id": "mdf-3mm-graveren-vector-co2-80w",
       "material": "MDF",
       "synonyms": [
         "medium density fibreboard"
       ],
       "thickness_mm": 3,
-      "operation": "graveren",
+      "operation": "graveren-vector",
       "machine": {
         "laser_type": "co2-glass",
         "power_watt": 80,
@@ -599,14 +599,14 @@
       "verified": false
     },
     {
-      "id": "rubber-lasergraveerbaar-2p3mm-rasteren-co2-80w",
+      "id": "rubber-lasergraveerbaar-2p3mm-graveren-raster-co2-80w",
       "material": "Rubber (lasergraveerbaar)",
       "synonyms": [
         "laser rubber",
         "stempelrubber"
       ],
       "thickness_mm": 2.3,
-      "operation": "rasteren",
+      "operation": "graveren-raster",
       "machine": {
         "laser_type": "co2-glass",
         "power_watt": 80,
@@ -625,14 +625,14 @@
       "verified": false
     },
     {
-      "id": "steen-leisteen-graveren-co2-80w",
+      "id": "steen-leisteen-graveren-vector-co2-80w",
       "material": "Steen (leisteen)",
       "synonyms": [
         "slate",
         "leisteen"
       ],
       "thickness_mm": null,
-      "operation": "graveren",
+      "operation": "graveren-vector",
       "machine": {
         "laser_type": "co2-glass",
         "power_watt": 80,

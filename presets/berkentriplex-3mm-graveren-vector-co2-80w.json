@@ -1,12 +1,12 @@
 {
-  "id": "berkentriplex-3mm-graveren-co2-80w",
+  "id": "berkentriplex-3mm-graveren-vector-co2-80w",
   "material": "Berkentriplex",
   "synonyms": [
     "berken multiplex",
     "birch plywood"
   ],
   "thickness_mm": 3,
-  "operation": "graveren",
+  "operation": "graveren-vector",
   "machine": {
     "laser_type": "co2-glass",
     "power_watt": 80,
