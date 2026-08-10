@@ -16,8 +16,7 @@ jobs:
       - run: pip install jsonschema
       - run: python scripts/validate.py
       - run: python scripts/compile.py
-      - name: De gecompileerde catalogus meesturen
-        uses: actions/upload-artifact@v4
-        with:
-          name: presets
-          path: presets.json
+      - name: presets.json moet bijgewerkt zijn
+        # De app haalt deze op van `main`, dus hij hoort in de repo te staan
+        # en gelijk te zijn aan wat de presets opleveren.
+        run: git diff --exit-code presets.json

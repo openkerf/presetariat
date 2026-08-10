@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "version": "96822d323dd8",
+  "count": 26,
+  "presets": [
+    {
+      "id": "acrylaat-geextrudeerd-3mm-snijden-co2-80w",
+      "material": "Acrylaat (geëxtrudeerd)",
+      "synonyms": [
+        "extruded acrylic",
+        "XT"
+      ],
+      "thickness_mm": 3,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 16,
+      "power_percent": 55,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "acrylaat-gegoten-3mm-graveren-co2-80w",
+      "material": "Acrylaat (gegoten)",
+      "synonyms": [
+        "plexiglas",
+        "PMMA",
+        "cast acrylic"
+      ],
+      "thickness_mm": 3,
+      "operation": "graveren",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 300,
+      "power_percent": 25,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "acrylaat-gegoten-3mm-snijden-co2-80w",
+      "material": "Acrylaat (gegoten)",
+      "synonyms": [
+        "plexiglas",
+        "PMMA",
+        "cast acrylic"
+      ],
+      "thickness_mm": 3,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 14,
+      "power_percent": 60,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "acrylaat-gegoten-5mm-snijden-co2-80w",
+      "material": "Acrylaat (gegoten)",
+      "synonyms": [
+        "plexiglas",
+        "PMMA",
+        "cast acrylic"
+      ],
+      "thickness_mm": 5,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 8,
+      "power_percent": 75,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "acrylaat-gegoten-8mm-snijden-co2-80w",
+      "material": "Acrylaat (gegoten)",
+      "synonyms": [
+        "plexiglas",
+        "PMMA",
+        "cast acrylic"
+      ],
+      "thickness_mm": 8,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 4,
+      "power_percent": 90,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "berkentriplex-3mm-graveren-co2-80w",
+      "material": "Berkentriplex",
+      "synonyms": [
+        "berken multiplex",
+        "birch plywood"
+      ],
+      "thickness_mm": 3,
+      "operation": "graveren",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 250,
+      "power_percent": 20,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "berkentriplex-3mm-rasteren-co2-80w",
+      "material": "Berkentriplex",
+      "synonyms": [
+        "berken multiplex",
+        "birch plywood"
+      ],
+      "thickness_mm": 3,
+      "operation": "rasteren",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 350,
+      "power_percent": 25,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "berkentriplex-3mm-snijden-co2-80w",
+      "material": "Berkentriplex",
+      "synonyms": [
+        "berken multiplex",
+        "birch plywood"
+      ],
+      "thickness_mm": 3,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 12,
+      "power_percent": 65,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "berkentriplex-4mm-snijden-co2-80w",
+      "material": "Berkentriplex",
+      "synonyms": [
+        "berken multiplex",
+        "birch plywood"
+      ],
+      "thickness_mm": 4,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 9,
+      "power_percent": 70,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "berkentriplex-6mm-snijden-co2-80w",
+      "material": "Berkentriplex",
+      "synonyms": [
+        "berken multiplex",
+        "birch plywood"
+      ],
+      "thickness_mm": 6,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 6,
+      "power_percent": 80,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "geanodiseerd-aluminium-markeren-co2-80w",
+      "material": "Geanodiseerd aluminium",
+      "synonyms": [
+        "anodised aluminium"
+      ],
+      "thickness_mm": null,
+      "operation": "markeren",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 400,
+      "power_percent": 60,
+      "passes": 1,
+      "air_assist": false,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "glas-markeren-co2-80w",
+      "material": "Glas",
+      "synonyms": [
+        "glass"
+      ],
+      "thickness_mm": null,
+      "operation": "markeren",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 300,
+      "power_percent": 35,
+      "passes": 1,
+      "air_assist": false,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "karton-2mm-snijden-co2-80w",
+      "material": "Karton",
+      "synonyms": [
+        "cardboard",
+        "grijsbord"
+      ],
+      "thickness_mm": 2,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 30,
+      "power_percent": 35,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "kurk-3mm-snijden-co2-80w",
+      "material": "Kurk",
+      "synonyms": [
+        "cork"
+      ],
+      "thickness_mm": 3,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 18,
+      "power_percent": 50,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "leer-plantaardig-gelooid-2mm-graveren-co2-80w",
+      "material": "Leer (plantaardig gelooid)",
+      "synonyms": [
+        "leather",
+        "veg-tan"
+      ],
+      "thickness_mm": 2,
+      "operation": "graveren",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 300,
+      "power_percent": 18,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "leer-plantaardig-gelooid-2mm-snijden-co2-80w",
+      "material": "Leer (plantaardig gelooid)",
+      "synonyms": [
+        "leather",
+        "veg-tan"
+      ],
+      "thickness_mm": 2,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 20,
+      "power_percent": 45,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "massief-eiken-6mm-graveren-co2-80w",
+      "material": "Massief eiken",
+      "synonyms": [
+        "oak",
+        "eikenhout"
+      ],
+      "thickness_mm": 6,
+      "operation": "graveren",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 180,
+      "power_percent": 30,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "massief-eiken-6mm-snijden-co2-80w",
+      "material": "Massief eiken",
+      "synonyms": [
+        "oak",
+        "eikenhout"
+      ],
+      "thickness_mm": 6,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 4,
+      "power_percent": 90,
+      "passes": 2,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "mdf-3mm-graveren-co2-80w",
+      "material": "MDF",
+      "synonyms": [
+        "medium density fibreboard"
+      ],
+      "thickness_mm": 3,
+      "operation": "graveren",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 220,
+      "power_percent": 22,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "mdf-3mm-snijden-co2-80w",
+      "material": "MDF",
+      "synonyms": [
+        "medium density fibreboard"
+      ],
+      "thickness_mm": 3,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 10,
+      "power_percent": 70,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "mdf-6mm-snijden-co2-80w",
+      "material": "MDF",
+      "synonyms": [
+        "medium density fibreboard"
+      ],
+      "thickness_mm": 6,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 5,
+      "power_percent": 85,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "papier-0p3mm-snijden-co2-80w",
+      "material": "Papier",
+      "synonyms": [
+        "paper",
+        "kaartpapier"
+      ],
+      "thickness_mm": 0.3,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 60,
+      "power_percent": 20,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "populieren-triplex-3mm-snijden-co2-80w",
+      "material": "Populieren triplex",
+      "synonyms": [
+        "poplar plywood"
+      ],
+      "thickness_mm": 3,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 14,
+      "power_percent": 60,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "rubber-lasergraveerbaar-2p3mm-rasteren-co2-80w",
+      "material": "Rubber (lasergraveerbaar)",
+      "synonyms": [
+        "laser rubber",
+        "stempelrubber"
+      ],
+      "thickness_mm": 2.3,
+      "operation": "rasteren",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 200,
+      "power_percent": 60,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "steen-leisteen-graveren-co2-80w",
+      "material": "Steen (leisteen)",
+      "synonyms": [
+        "slate",
+        "leisteen"
+      ],
+      "thickness_mm": null,
+      "operation": "graveren",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 250,
+      "power_percent": 45,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    },
+    {
+      "id": "vilt-wol-3mm-snijden-co2-80w",
+      "material": "Vilt (wol)",
+      "synonyms": [
+        "felt",
+        "wolvilt"
+      ],
+      "thickness_mm": 3,
+      "operation": "snijden",
+      "machine": {
+        "laser_type": "co2-glass",
+        "power_watt": 80,
+        "lens_mm": 50.8
+      },
+      "speed_mm_s": 25,
+      "power_percent": 40,
+      "passes": 1,
+      "air_assist": true,
+      "focus_offset_mm": 0,
+      "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+      "source": {
+        "kind": "handmatig",
+        "by": "presetariat-prefill"
+      },
+      "verified": false
+    }
+  ]
+}

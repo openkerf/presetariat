@@ -8,7 +8,8 @@ bewerking te lasersnijden of te graveren op een bepaald soort machine.
 
 `presets/` — één JSON-bestand per preset, met de bestandsnaam gelijk aan het
 `id`. `schema/preset.schema.json` beschrijft precies wat er in mag.
-`presets.json` in de release is de gecompileerde catalogus die de app ophaalt.
+`presets.json` is de gecompileerde catalogus die de app ophaalt; die staat in de
+repo en hangt ook aan elke release. CI controleert dat hij bij de presets past.
 
 ## Waarom het zo streng is
 
@@ -47,3 +48,9 @@ pip install jsonschema
 python scripts/validate.py   # schema, unieke id's, bestandsnamen
 python scripts/compile.py    # bouwt presets.json
 ```
+
+## Nog te doen
+
+De workflows staan in `.ci-pending/` in plaats van `.github/workflows/`: het
+token waarmee de repo is aangemaakt had geen `workflow`-scope. Na
+`gh auth refresh -s workflow` kunnen ze op hun plek.
