@@ -1,0 +1,27 @@
+name: uitbrengen
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+# De app haalt de catalogus op bij de laatste release; die moet er dus als
+# los bestand aan hangen, niet alleen in de repo staan.
+permissions:
+  contents: write
+
+jobs:
+  uitbrengen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install jsonschema
+      - run: python scripts/validate.py
+      - run: python scripts/compile.py
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: presets.json
+          generate_release_notes: true

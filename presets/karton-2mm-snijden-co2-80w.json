@@ -1,0 +1,26 @@
+{
+  "id": "karton-2mm-snijden-co2-80w",
+  "material": "Karton",
+  "synonyms": [
+    "cardboard",
+    "grijsbord"
+  ],
+  "thickness_mm": 2,
+  "operation": "snijden",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 80,
+    "lens_mm": 50.8
+  },
+  "speed_mm_s": 30,
+  "power_percent": 35,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/openkerf/presetariat/schema/preset.schema.json",
+  "title": "Presetariat-preset",
+  "description": "Eén laserinstelling voor één materiaal, dikte, bewerking en machinesoort.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "material",
+    "operation",
+    "machine",
+    "speed_mm_s",
+    "power_percent",
+    "source"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Stabiele sleutel; wijzigt nooit, ook niet als de waarden bijgesteld worden."
+    },
+    "material": { "type": "string", "minLength": 2 },
+    "synonyms": {
+      "type": "array",
+      "items": { "type": "string" },
+      "default": [],
+      "description": "Andere namen voor hetzelfde materiaal, zodat zoeken in beide talen werkt."
+    },
+    "thickness_mm": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
+    "operation": { "enum": ["snijden", "graveren", "rasteren", "markeren"] },
+    "machine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["laser_type", "power_watt"],
+      "properties": {
+        "laser_type": { "enum": ["co2-glass", "co2-rf", "diode", "fiber"] },
+        "power_watt": { "type": "number", "exclusiveMinimum": 0, "maximum": 1000 },
+        "lens_mm": { "type": ["number", "null"], "exclusiveMinimum": 0 }
+      }
+    },
+    "speed_mm_s": { "type": "number", "exclusiveMinimum": 0, "maximum": 2000 },
+    "power_percent": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 },
+    "passes": { "type": "integer", "minimum": 1, "maximum": 20, "default": 1 },
+    "air_assist": { "type": "boolean", "default": true },
+    "focus_offset_mm": { "type": "number", "minimum": -50, "maximum": 50, "default": 0 },
+    "note": { "type": "string", "default": "" },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind"],
+      "properties": {
+        "kind": {
+          "enum": ["testraster", "handmatig", "fabrikant"],
+          "description": "Waar de waarden vandaan komen. Een testraster weegt zwaarder dan een gok."
+        },
+        "by": { "type": "string" },
+        "url": { "type": "string", "format": "uri" }
+      }
+    },
+    "verified": {
+      "type": "boolean",
+      "default": false,
+      "description": "Door een tweede persoon op een eigen machine nagebrand."
+    }
+  }
+}

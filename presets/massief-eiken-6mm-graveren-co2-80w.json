@@ -1,0 +1,26 @@
+{
+  "id": "massief-eiken-6mm-graveren-co2-80w",
+  "material": "Massief eiken",
+  "synonyms": [
+    "oak",
+    "eikenhout"
+  ],
+  "thickness_mm": 6,
+  "operation": "graveren",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 80,
+    "lens_mm": 50.8
+  },
+  "speed_mm_s": 180,
+  "power_percent": 30,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false
+}

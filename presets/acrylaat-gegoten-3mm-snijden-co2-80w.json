@@ -1,0 +1,27 @@
+{
+  "id": "acrylaat-gegoten-3mm-snijden-co2-80w",
+  "material": "Acrylaat (gegoten)",
+  "synonyms": [
+    "plexiglas",
+    "PMMA",
+    "cast acrylic"
+  ],
+  "thickness_mm": 3,
+  "operation": "snijden",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 80,
+    "lens_mm": 50.8
+  },
+  "speed_mm_s": 14,
+  "power_percent": 60,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false
+}

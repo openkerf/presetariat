@@ -1,0 +1,26 @@
+{
+  "id": "vilt-wol-3mm-snijden-co2-80w",
+  "material": "Vilt (wol)",
+  "synonyms": [
+    "felt",
+    "wolvilt"
+  ],
+  "thickness_mm": 3,
+  "operation": "snijden",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 80,
+    "lens_mm": 50.8
+  },
+  "speed_mm_s": 25,
+  "power_percent": 40,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false
+}

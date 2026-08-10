@@ -1,0 +1,26 @@
+{
+  "id": "steen-leisteen-graveren-co2-80w",
+  "material": "Steen (leisteen)",
+  "synonyms": [
+    "slate",
+    "leisteen"
+  ],
+  "thickness_mm": null,
+  "operation": "graveren",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 80,
+    "lens_mm": 50.8
+  },
+  "speed_mm_s": 250,
+  "power_percent": 45,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false
+}

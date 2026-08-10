@@ -1,0 +1,26 @@
+{
+  "id": "papier-0p3mm-snijden-co2-80w",
+  "material": "Papier",
+  "synonyms": [
+    "paper",
+    "kaartpapier"
+  ],
+  "thickness_mm": 0.3,
+  "operation": "snijden",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 80,
+    "lens_mm": 50.8
+  },
+  "speed_mm_s": 60,
+  "power_percent": 20,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false
+}

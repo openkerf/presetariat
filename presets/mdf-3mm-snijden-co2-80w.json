@@ -1,0 +1,25 @@
+{
+  "id": "mdf-3mm-snijden-co2-80w",
+  "material": "MDF",
+  "synonyms": [
+    "medium density fibreboard"
+  ],
+  "thickness_mm": 3,
+  "operation": "snijden",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 80,
+    "lens_mm": 50.8
+  },
+  "speed_mm_s": 10,
+  "power_percent": 70,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false
+}

@@ -1,0 +1,23 @@
+name: valideren
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  valideren:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install jsonschema
+      - run: python scripts/validate.py
+      - run: python scripts/compile.py
+      - name: De gecompileerde catalogus meesturen
+        uses: actions/upload-artifact@v4
+        with:
+          name: presets
+          path: presets.json

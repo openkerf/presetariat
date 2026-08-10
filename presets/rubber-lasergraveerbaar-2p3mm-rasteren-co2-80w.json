@@ -1,0 +1,26 @@
+{
+  "id": "rubber-lasergraveerbaar-2p3mm-rasteren-co2-80w",
+  "material": "Rubber (lasergraveerbaar)",
+  "synonyms": [
+    "laser rubber",
+    "stempelrubber"
+  ],
+  "thickness_mm": 2.3,
+  "operation": "rasteren",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 80,
+    "lens_mm": 50.8
+  },
+  "speed_mm_s": 200,
+  "power_percent": 60,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "geanodiseerd-aluminium-markeren-co2-80w",
+  "material": "Geanodiseerd aluminium",
+  "synonyms": [
+    "anodised aluminium"
+  ],
+  "thickness_mm": null,
+  "operation": "markeren",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 80,
+    "lens_mm": 50.8
+  },
+  "speed_mm_s": 400,
+  "power_percent": 60,
+  "passes": 1,
+  "air_assist": false,
+  "focus_offset_mm": 0,
+  "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false
+}
