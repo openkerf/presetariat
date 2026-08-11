@@ -48,9 +48,3 @@ pip install jsonschema
 python scripts/validate.py   # schema, unieke id's, bestandsnamen
 python scripts/compile.py    # bouwt presets.json
 ```
-
-## Nog te doen
-
-De workflows staan in `.ci-pending/` in plaats van `.github/workflows/`: het
-token waarmee de repo is aangemaakt had geen `workflow`-scope. Na
-`gh auth refresh -s workflow` kunnen ze op hun plek.
