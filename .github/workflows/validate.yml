@@ -22,4 +22,16 @@ jobs:
       # release asset, and tracking it makes a merge conflict out of every contribution.
       - run: python tools/compile.py
       - name: presets.json stays out of the repository
-        run: git diff --exit-code -- . ':!presets.json' && git status --porcelain presets.json | grep -q '^??' 
+        # It is a release asset, built by tools/compile.py at tag time. Tracking it makes
+        # a merge conflict out of every contribution, which is how a curated set becomes
+        # one nobody wants to touch.
+        #
+        # `git status --porcelain` was the first attempt and it cannot work: the file is
+        # in .gitignore, so it is not listed at all and the grep found nothing. Asking
+        # the index directly is the honest question.
+        run: |
+          git diff --exit-code
+          if git ls-files --error-unmatch presets.json >/dev/null 2>&1; then
+            echo "presets.json is tracked. It is built at release time; take it out of the index."
+            exit 1
+          fi 
