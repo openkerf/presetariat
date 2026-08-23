@@ -16,7 +16,8 @@ jobs:
       # opencv is here for one check: that the code in a board's photograph really
       # names that board. It is what separates "somebody says they burned it" from
       # "here is the tile", and it is ten lines of the whole run.
-      - run: pip install jsonschema opencv-python-headless
+      # Pillow for the photograph sizes, opencv for the code inside them.
+      - run: pip install jsonschema opencv-python-headless pillow
       - run: python tools/validate.py
       # The compiled catalogue must build, and must not be in the repository: it is a
       # release asset, and tracking it makes a merge conflict out of every contribution.

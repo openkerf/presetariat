@@ -10,8 +10,10 @@ week, or it will not be done at all. So the checks a machine can make are in
 - No duplicate: no second entry for the same material, thickness, operation, laser kind
   and wattage band at the same tier.
 - Nothing measured is derived from something that was already in here.
-- A measured entry has a board, a photograph, and a **code in that photograph that names
-  the board**.
+- A measured entry has a board, a photograph of about 2000 px, and a **code in that
+  photograph that names the board**. Measured: a 1600 px picture of an 18 mm code decodes
+  36 times out of 40 and a 2000 px one 40 out of 40, so the size is a rule and not a
+  preference.
 - The compiled catalogue is not in the pull request.
 
 If CI is red, the answer is "put that right first". You are not the linter.
