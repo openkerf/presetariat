@@ -1,0 +1,49 @@
+name: Offer a setting
+description: One material, one thickness, one operation, one kind of machine.
+labels: ["preset"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        OpenKerf can fill most of this in for you: open the material library, find the
+        setting and choose **Offer to the Presetariat**. It writes a folder with the
+        entry, the board and the photograph — drag those files in below.
+
+        Everything you offer here is licensed under CC BY 4.0, and your handle travels
+        with it so that whoever uses it can credit you.
+  - type: textarea
+    id: entry
+    attributes:
+      label: The entry
+      description: The JSON from the folder OpenKerf wrote, or a copy of an entry from presets/ with your numbers in it.
+      render: json
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Measured, or a starting point?
+      description: Measured means there is a test board and a photograph of it. A starting point is a considered guess, and that is a real answer too.
+      options:
+        - Measured — I burned a board and can show it
+        - Starting point — a considered guess
+    validations:
+      required: true
+  - type: textarea
+    id: board
+    attributes:
+      label: The board and its photograph
+      description: For a measured entry: the boards/<uid>.json from the folder, and the photograph dragged in here. The code on the tile has to be readable in the picture.
+  - type: input
+    id: machine
+    attributes:
+      label: The machine
+      description: Kind, wattage, lens, and the hours on the tube if you know them.
+      placeholder: CO2 glass, 80 W, 50.8 mm lens, about 400 hours
+    validations:
+      required: true
+  - type: textarea
+    id: watch
+    attributes:
+      label: What should somebody watch out for?
+      description: One or two sentences. This becomes the note on the entry, in English.

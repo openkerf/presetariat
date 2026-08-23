@@ -10,17 +10,26 @@
   "machine": {
     "laser_type": "co2-glass",
     "power_watt": 80,
-    "lens_mm": 50.8
+    "lens_mm": 50.8,
+    "tube_hours": null
   },
   "speed_mm_s": 12,
   "power_percent": 65,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,
-  "note": "Startwaarde, niet gemeten. Brand een testraster voordat je hier op vertrouwt.",
+  "note": "A starting point, not a measurement. Burn a test grid before you trust it: a tube, a lens and a sheet of plywood all differ.",
   "source": {
     "kind": "handmatig",
     "by": "presetariat-prefill"
   },
-  "verified": false
+  "verified": false,
+  "tier": "starting_point",
+  "by": "RespawnDespair",
+  "board": null,
+  "measured_at": null,
+  "catalogued_at": "2026-08-23",
+  "result": null,
+  "derived_from": null,
+  "verified_by": []
 }

@@ -1,0 +1,64 @@
+{
+  "_comment": "A copy of MATERIAL_FAMILIES in api/openkerf_api/library.py. The catalogue's own tuple rule counts one entry per family, so the two sides may not drift; tools/validate.py fails when this file and the app disagree about a name it can check. The key is the English word that ends up on screen; the trigger words stay multilingual, because people name their materials in their own language.",
+  "families": {
+    "plywood": [
+      "multiplex",
+      "triplex",
+      "plywood",
+      "ply"
+    ],
+    "birch": [
+      "berken",
+      "berk",
+      "birch"
+    ],
+    "poplar": [
+      "populier",
+      "poplar"
+    ],
+    "oak": [
+      "eiken",
+      "eik",
+      "oak"
+    ],
+    "mdf": [
+      "mdf"
+    ],
+    "acrylic": [
+      "acryl",
+      "acrylaat",
+      "acrylic",
+      "plexiglas",
+      "plexi",
+      "pmma"
+    ],
+    "cardboard": [
+      "karton",
+      "kartonnen",
+      "cardboard"
+    ],
+    "paper": [
+      "papier",
+      "paper"
+    ],
+    "leather": [
+      "leer",
+      "leder",
+      "leather"
+    ],
+    "felt": [
+      "vilt",
+      "felt"
+    ],
+    "steel": [
+      "rvs",
+      "inox",
+      "staal",
+      "steel"
+    ],
+    "aluminium": [
+      "aluminium",
+      "alu"
+    ]
+  }
+}

@@ -1,50 +1,84 @@
 # Presetariat
 
-Gedeelde laserinstellingen voor [OpenKerf](https://github.com/openkerf/openkerf).
-Eén preset beschrijft wat er nodig is om één materiaal, in één dikte, met één
-bewerking te lasersnijden of te graveren op een bepaald soort machine.
+Shared laser settings for [OpenKerf](https://github.com/openkerf/openkerf). One entry says
+what it takes to cut or engrave **one material, in one thickness, with one operation, on
+one kind of machine**.
 
-## Wat er in zit
+It is a **curated set, not a collection**. The catalogue holds at most one measured entry
+and one starting point per material and machine shape, so that a person who has just set
+up a laser is handed *an* answer rather than forty. Anybody may offer an entry; a
+maintainer decides whether the set is better with it than without it.
 
-`presets/` — één JSON-bestand per preset, met de bestandsnaam gelijk aan het
-`id`. `schema/preset.schema.json` beschrijft precies wat er in mag.
-`presets.json` is de gecompileerde catalogus die de app ophaalt; die staat in de
-repo en hangt ook aan elke release. CI controleert dat hij bij de presets past.
+## What OpenKerf does with it
 
-## Waarom het zo streng is
+You define your machine, and OpenKerf notices you have no settings for it yet. It offers
+to fetch the ones that match your kind of laser and its wattage. Every import is
+labelled, and can be taken back in one press — so trying the catalogue is never a
+one-way door.
 
-Een preset met een verkeerde vermogenswaarde is geen typefout maar verbrand
-materiaal, en in het slechtste geval een brand. Daarom valideert CI elke
-inzending tegen het schema, en draagt elke preset zijn herkomst mee:
+Nothing in the app depends on this repository being reachable: the app ships the same
+starting points inside it. The catalogue is what makes them better over time.
 
-| `source.kind` | Betekenis |
-|---|---|
-| `testraster` | Gemeten met een testraster op een echte machine |
-| `handmatig` | Iemands werkende instelling, maar niet systematisch gemeten |
-| `fabrikant` | Uit een tabel van de leverancier van het materiaal |
+## What is in here
 
-`verified: true` betekent dat een **tweede** persoon het op een eigen machine
-heeft nagebrand. De app toont dat onderscheid, zodat je zelf kunt wegen hoe veel
-vertrouwen een waarde verdient.
-
-De eerste vulling (`scripts/prefill.py`) staat bewust als `handmatig` en
-`verified: false`: het zijn startpunten om een testraster omheen te leggen, geen
-gemeten resultaten.
-
-## Een preset bijdragen
-
-1. Brand een testraster in OpenKerf en laat er een preset uit halen
-2. Gebruik "Deel deze preset" in de materiaalbibliotheek — dat opent een
-   voorstel met de JSON er al in
-3. Of met de hand: voeg `presets/<id>.json` toe en open een pull request
-
-Machines verschillen: een 80 W-buis van twee jaar oud is geen 80 W-buis van
-gisteren. Een preset is een startpunt, altijd.
-
-## Lokaal controleren
-
-```bash
-pip install jsonschema
-python scripts/validate.py   # schema, unieke id's, bestandsnamen
-python scripts/compile.py    # bouwt presets.json
 ```
+presets/<id>.json      one entry per file, the file name is the id
+boards/<uid>.json      one test board per file: what was burned, and how
+photos/<uid>.jpg       the photograph of that board, ≤ 1600 px, ≤ 2 MB
+schema/                what may be in each of those, as JSON Schema
+tools/validate.py      every check CI runs; run it before you offer anything
+tools/compile.py       builds presets.json at release time
+```
+
+`presets.json` is **not** in the repository. It is built from the entries and attached to
+a release, and the app reads
+`https://github.com/openkerf/presetariat/releases/latest/download/presets.json`. Two
+gates, not one: somebody merged the entry, and somebody decided the set was worth
+shipping. It also keeps the generated file out of everybody's merge conflicts.
+
+## Two tiers, and the difference matters
+
+| `tier` | What it means |
+|---|---|
+| `measured` | Burned on a real machine, read off a test board that is in `boards/`, with a photograph of that board in `photos/`. |
+| `starting_point` | A considered guess, or a manufacturer's figure. Good enough to begin, not good enough to trust. |
+
+Both are welcome. The app shows the tier on every row and never hides one behind the
+other — a starting point that says so is a real answer to "my machine has no settings";
+a starting point pretending to be a measurement is how somebody loses a sheet of walnut.
+
+The 26 entries this catalogue started with are all starting points, all for an 80 W CO₂
+glass tube, and none of them has been burned by anybody. That is written on them.
+
+## Offering an entry
+
+1. In OpenKerf: open the material library, find the setting, and choose **Offer to the
+   Presetariat**. It writes a folder with the entry, the board and the photograph, and
+   opens a pre-filled issue.
+2. Drag the files from that folder into the issue. GitHub hosts them; a maintainer moves
+   them into `presets/`, `boards/` and `photos/`.
+3. Or do it by hand: copy an entry from `presets/`, change what needs changing, and open a
+   pull request. Run `python tools/validate.py` first — it prints exactly what CI prints.
+
+What a maintainer weighs is in [CURATION.md](CURATION.md). It is short on purpose.
+
+**A setting that came out of this catalogue cannot come back in as evidence.** An entry
+you adjusted from another one says `derived_from`, stays a starting point, and CI refuses
+it as measured. Without that rule the same guess multiplies across every wattage anybody
+owns, and the set stops meaning anything.
+
+## Licence and attribution
+
+Everything here is under [CC BY 4.0](LICENSE). Use it, ship it, sell what you make with
+it — and say where it came from. Every entry carries the handle of whoever offered it in
+its `by` field, and the compiled catalogue carries the licence beside the data, so an app
+that passes it on can credit it without going looking.
+
+By offering an entry you license it under the same terms.
+
+## A word about safety
+
+These are numbers that drive a laser. A wrong figure is not a typing mistake: it is burnt
+material, a ruined lens, or a fire. The tiers, the boards, the photographs and the review
+all exist for that one reason. Burn a test grid on a scrap before you trust any of this
+on something you care about.

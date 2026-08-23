@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/openkerf/presetariat/schema/board.schema.json",
+  "title": "Presetariat board",
+  "description": "One test board: the tile that was burned, what was on it, and the photograph it was read from. A measured preset points at one of these, which is what makes it evidence rather than a claim.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "uid",
+    "machine",
+    "material",
+    "operation",
+    "burned_at",
+    "by"
+  ],
+  "properties": {
+    "uid": {
+      "type": "string",
+      "pattern": "^OK1[0-9A-HJKMNP-TV-Z]{8}$",
+      "description": "The board's own name, and the string its QR carries as OK1:<the eight characters>. Crockford base32 without I, L, O and U, because those are the characters a person mistypes off a photograph."
+    },
+    "machine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "laser_type",
+        "power_watt"
+      ],
+      "properties": {
+        "laser_type": {
+          "enum": [
+            "co2-glass",
+            "co2-rf",
+            "diode",
+            "fiber",
+            "uv",
+            "unknown"
+          ]
+        },
+        "power_watt": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1000
+        },
+        "lens_mm": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "tube_hours": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "material": {
+      "type": "string",
+      "minLength": 2
+    },
+    "synonyms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "thickness_mm": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 100
+    },
+    "operation": {
+      "enum": [
+        "snijden",
+        "graveren-vector",
+        "graveren-raster",
+        "markeren"
+      ]
+    },
+    "row_axis": {
+      "enum": [
+        "speed",
+        "power",
+        "interval"
+      ]
+    },
+    "column_axis": {
+      "enum": [
+        "speed",
+        "power",
+        "interval"
+      ]
+    },
+    "rows": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30
+    },
+    "columns": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 30
+    },
+    "speed": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "The two ends of the speed sweep, in mm/s."
+    },
+    "power": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "The two ends of the power sweep, in per cent."
+    },
+    "passes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 1
+    },
+    "cell_mm": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "gap_mm": {
+      "type": "number",
+      "minimum": 0
+    },
+    "cutout": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether the tile was cut loose from the sheet. A cut tile is the one you can keep and photograph flat."
+    },
+    "burned_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "photo": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "photos/<uid>.jpg. Required for a board a measured preset points at: the photograph is the evidence, and CI checks that the code in it names this board."
+    },
+    "note": {
+      "type": "string",
+      "default": ""
+    },
+    "by": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9-]{1,39}$"
+    }
+  }
+}

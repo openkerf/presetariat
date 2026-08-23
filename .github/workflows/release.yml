@@ -1,26 +1,27 @@
-name: uitbrengen
+name: release
 
 on:
   push:
     tags: ["v*"]
   workflow_dispatch:
 
-# De app haalt de catalogus op bij de laatste release; die moet er dus als
-# los bestand aan hangen, niet alleen in de repo staan.
+# The app fetches the catalogue from the latest release, so it has to hang off the tag
+# as a file of its own. That indirection is the second gate: a maintainer merged the
+# entry, and then a maintainer decided the set was worth shipping.
 permissions:
   contents: write
 
 jobs:
-  uitbrengen:
+  release:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install jsonschema
-      - run: python scripts/validate.py
-      - run: python scripts/compile.py
+      - run: pip install jsonschema opencv-python-headless
+      - run: python tools/validate.py
+      - run: python tools/compile.py
       - uses: softprops/action-gh-release@v2
         with:
           files: presets.json

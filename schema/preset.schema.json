@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/openkerf/presetariat/schema/preset.schema.json",
-  "title": "Presetariat-preset",
-  "description": "Eén laserinstelling voor één materiaal, dikte, bewerking en machinesoort.",
+  "title": "Presetariat preset",
+  "description": "One laser setting for one material, one thickness, one operation and one kind of machine.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -12,56 +12,234 @@
     "machine",
     "speed_mm_s",
     "power_percent",
-    "source"
+    "tier",
+    "by"
   ],
   "properties": {
     "id": {
       "type": "string",
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
-      "description": "Stabiele sleutel; wijzigt nooit, ook niet als de waarden bijgesteld worden."
+      "description": "Stable key; never changes, not even when the numbers are adjusted. Equal to the file name without .json."
     },
-    "material": { "type": "string", "minLength": 2 },
+    "material": {
+      "type": "string",
+      "minLength": 2
+    },
     "synonyms": {
       "type": "array",
-      "items": { "type": "string" },
+      "items": {
+        "type": "string"
+      },
       "default": [],
-      "description": "Andere namen voor hetzelfde materiaal, zodat zoeken in beide talen werkt."
+      "description": "Other names for the same material, so that searching works in more than one language."
     },
-    "thickness_mm": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
-    "operation": { "enum": ["snijden", "graveren-vector", "graveren-raster", "markeren"] },
+    "thickness_mm": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 100
+    },
+    "operation": {
+      "enum": [
+        "snijden",
+        "graveren-vector",
+        "graveren-raster",
+        "markeren"
+      ]
+    },
     "machine": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["laser_type", "power_watt"],
+      "required": [
+        "laser_type",
+        "power_watt"
+      ],
       "properties": {
-        "laser_type": { "enum": ["co2-glass", "co2-rf", "diode", "fiber"] },
-        "power_watt": { "type": "number", "exclusiveMinimum": 0, "maximum": 1000 },
-        "lens_mm": { "type": ["number", "null"], "exclusiveMinimum": 0 }
+        "laser_type": {
+          "enum": [
+            "co2-glass",
+            "co2-rf",
+            "diode",
+            "fiber",
+            "uv",
+            "unknown"
+          ],
+          "description": "uv is its own kind and not an alias of fiber: the optics, the speeds and the materials are all different."
+        },
+        "power_watt": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1000
+        },
+        "lens_mm": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "tube_hours": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "description": "Hours on the tube when this was measured. A two-year-old tube does not do what a new one did, and this is the only field that can say so."
+        }
       }
     },
-    "speed_mm_s": { "type": "number", "exclusiveMinimum": 0, "maximum": 2000 },
-    "power_percent": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 },
-    "passes": { "type": "integer", "minimum": 1, "maximum": 20, "default": 1 },
-    "air_assist": { "type": "boolean", "default": true },
-    "focus_offset_mm": { "type": "number", "minimum": -50, "maximum": 50, "default": 0 },
-    "note": { "type": "string", "default": "" },
+    "speed_mm_s": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 2000
+    },
+    "power_percent": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100
+    },
+    "passes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20,
+      "default": 1
+    },
+    "air_assist": {
+      "type": "boolean",
+      "default": true
+    },
+    "focus_offset_mm": {
+      "type": "number",
+      "minimum": -50,
+      "maximum": 50,
+      "default": 0
+    },
+    "note": {
+      "type": "string",
+      "default": "",
+      "description": "One or two sentences in English about what to watch for. English, because the catalogue is read in every language and the app shows this line as it stands."
+    },
     "source": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["kind"],
+      "required": [
+        "kind"
+      ],
       "properties": {
         "kind": {
-          "enum": ["testraster", "handmatig", "fabrikant"],
-          "description": "Waar de waarden vandaan komen. Een testraster weegt zwaarder dan een gok."
+          "enum": [
+            "testraster",
+            "handmatig",
+            "fabrikant"
+          ],
+          "description": "Where the numbers came from: a test grid, a considered guess, or a manufacturer's sheet. Kept for compatibility with schema 1; `tier` is what the app reads."
         },
-        "by": { "type": "string" },
-        "url": { "type": "string", "format": "uri" }
+        "by": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
       }
     },
     "verified": {
       "type": "boolean",
       "default": false,
       "description": "Door een tweede persoon op een eigen machine nagebrand."
+    },
+    "tier": {
+      "enum": [
+        "measured",
+        "starting_point"
+      ],
+      "description": "measured = burned on a real machine and photographed, with a board in boards/. starting_point = a considered guess. Both may be in the catalogue; only the label may not be wrong."
+    },
+    "board": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^OK1[0-9A-HJKMNP-TV-Z]{8}$",
+      "default": null,
+      "description": "The board this was read off, by its uid. Required when the tier is measured, and null otherwise."
+    },
+    "measured_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "default": null,
+      "description": "The day it was burned. Required when the tier is measured."
+    },
+    "catalogued_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date",
+      "default": null,
+      "description": "The day it went into the catalogue. Written when it is merged."
+    },
+    "result": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "default": null,
+      "description": "What came out of the material. Required when the tier is measured: a number without an outcome is not something anybody can judge.",
+      "properties": {
+        "cut_through": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "charring": {
+          "enum": [
+            "none",
+            "light",
+            "heavy"
+          ]
+        },
+        "kerf_mm": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 5
+        }
+      },
+      "required": [
+        "charring"
+      ]
+    },
+    "derived_from": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "The id this was adjusted from, when it is a starting point that leans on another entry. Must be absent or null when the tier is measured: a value that came out of this catalogue may not be washed back into it as evidence."
+    },
+    "by": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9-]{1,39}$",
+      "description": "The GitHub handle of whoever offered it. Not decoration: the licence is CC-BY-4.0, so this is the attribution somebody downstream has to be able to give."
+    },
+    "verified_by": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9-]{1,39}$"
+      },
+      "default": [],
+      "description": "Handles of people who burned it again on their own machine and got the same answer. Only a maintainer may add to this."
     }
   }
 }
