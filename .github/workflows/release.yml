@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install jsonschema opencv-python-headless
+      - run: pip install jsonschema opencv-python-headless pillow
       - run: python tools/validate.py
       - run: python tools/compile.py
       - uses: softprops/action-gh-release@v2

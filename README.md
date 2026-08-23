@@ -24,7 +24,7 @@ starting points inside it. The catalogue is what makes them better over time.
 ```
 presets/<id>.json      one entry per file, the file name is the id
 boards/<uid>.json      one test board per file: what was burned, and how
-photos/<uid>.jpg       the photograph of that board, ≤ 1600 px, ≤ 2 MB
+photos/<uid>.jpg       the photograph of that board, about 2000 px, ≤ 4 MB
 schema/                what may be in each of those, as JSON Schema
 tools/validate.py      every check CI runs; run it before you offer anything
 tools/compile.py       builds presets.json at release time

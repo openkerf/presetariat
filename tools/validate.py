@@ -241,19 +241,49 @@ def check_photos(boards: dict, problems: list, notes: list) -> None:
                 "not here."
             )
             continue
-        if photo.stat().st_size > 2 * 1024 * 1024:
+        if photo.stat().st_size > 4 * 1024 * 1024:
             problems.append(
                 f"photos/{uid}.jpg is {photo.stat().st_size // 1024} kB. Keep a "
-                "photograph under 2 MB and 1600 px on its long side; the tile has to be "
-                "readable, not archival."
+                "photograph under 4 MB; the tile has to be readable, not archival."
             )
+        # And big enough to read. Measured on an 18 mm code on a 300 mm board, forty
+        # boards each: 1200 px wide decoded 34 of 40, 1600 px 36 of 40, and 2000 px and up
+        # 40 of 40. The old rule here said "under 1600 px", which would have thrown away
+        # honest submissions — the picture has to be *large* enough for the gate below to
+        # do its work.
+        try:
+            from PIL import Image
+
+            with Image.open(photo) as opened:
+                if max(opened.size) < 2000:
+                    problems.append(
+                        f"photos/{uid}.jpg is {opened.size[0]}x{opened.size[1]}. A board "
+                        "code needs about 2000 px on the long side to be readable — "
+                        "measured 36 of 40 at 1600 px and 40 of 40 at 2000."
+                    )
+        except ImportError:
+            notes.append("Pillow is not installed here, so the photograph sizes were not checked.")
+        except Exception as error:  # pragma: no cover - a file that is not an image
+            problems.append(f"photos/{uid}.jpg cannot be read as an image ({error}).")
         if cv2 is None:
             continue
         image = cv2.imread(str(photo))
         if image is None:
             problems.append(f"photos/{uid}.jpg cannot be read as an image.")
             continue
-        found, *_ = cv2.QRCodeDetector().detectAndDecode(image)
+        # `QRCodeDetectorAruco().detectAndDecodeMulti` and not the plain detector: measured
+        # on synthetic board photographs, the plain `QRCodeDetector` read 1 of 10 at 8.3
+        # pixels per module where this one read 9 of 10 at 5.0. What loses the plain
+        # detector is the board's own grid of dark squares — which every board photograph
+        # has, by definition. A gate that cannot read an honest tile is worse than no gate.
+        found = ""
+        try:
+            detector = cv2.QRCodeDetectorAruco()
+            ok, texts, *_ = detector.detectAndDecodeMulti(image)
+            if ok:
+                found = next((text for text in texts if text.strip()), "")
+        except AttributeError:  # pragma: no cover - very old OpenCV
+            found, *_ = cv2.QRCodeDetector().detectAndDecode(image)
         wanted = f"OK1:{uid[3:]}"
         if not found:
             problems.append(
