@@ -41,9 +41,9 @@ import jsonschema
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UID = re.compile(r"^OK1[0-9A-HJKMNP-TV-Z]{8}$")
 
-#: The wattage bands the tuple rule counts in. A 60 W and an 80 W CO2 laser are two
+#: The wattage bands the tuple rule counts in. A 50 W and an 80 W CO2 laser are two
 #: different machines as far as a sheet of plywood is concerned; a 60 and a 65 are not.
-BANDS = ((0, 15), (16, 45), (46, 90), (91, 150), (151, 100000))
+BANDS = ((0, 15), (16, 45), (46, 65), (66, 90), (91, 150), (151, 100000))
 
 
 def band_of(watt) -> str:

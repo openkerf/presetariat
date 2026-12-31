@@ -12,12 +12,12 @@
     "lens_mm": 50.8,
     "tube_hours": null
   },
-  "speed_mm_s": 18,
-  "power_percent": 50,
+  "speed_mm_s": 30,
+  "power_percent": 25,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,
-  "note": "A starting point, not a measurement. Burn a test grid before you trust it: a tube, a lens and a sheet of plywood all differ.",
+  "note": "A starting point out of published tables, not a measurement. Published for 60 to 80 W: 30 mm/s at 25% (1Laser). Cork darkens quickly. Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
   "source": {
     "kind": "handmatig",
     "by": "presetariat-prefill"
@@ -27,7 +27,7 @@
   "by": "RespawnDespair",
   "board": null,
   "measured_at": null,
-  "catalogued_at": "2026-08-23",
+  "catalogued_at": "2026-12-31",
   "result": null,
   "derived_from": null,
   "verified_by": []

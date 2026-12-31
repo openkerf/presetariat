@@ -47,8 +47,10 @@ Both are welcome. The app shows the tier on every row and never hides one behind
 other — a starting point that says so is a real answer to "my machine has no settings";
 a starting point pretending to be a measurement is how somebody loses a sheet of walnut.
 
-The 26 entries this catalogue started with are all starting points, all for an 80 W CO₂
-glass tube, and none of them has been burned by anybody. That is written on them.
+The 54 entries that are in here now are all starting points, 27 for a 50 W and 27 for an
+80 W CO₂ glass tube. They come out of tables that makers of lasers and their users have
+published; the note of each entry says which, with their numbers, and says so when there was no table
+for that wattage. None of them has been burned for this catalogue.
 
 ## Offering an entry
 

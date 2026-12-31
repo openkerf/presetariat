@@ -1,0 +1,34 @@
+{
+  "id": "glas-markeren-co2-50w",
+  "material": "Glas",
+  "synonyms": [
+    "glass"
+  ],
+  "thickness_mm": null,
+  "operation": "markeren",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 50,
+    "lens_mm": 50.8,
+    "tube_hours": null
+  },
+  "speed_mm_s": 250,
+  "power_percent": 25,
+  "passes": 1,
+  "air_assist": false,
+  "focus_offset_mm": 0,
+  "note": "A starting point out of published tables, not a measurement. Published for 40 to 60 W: 300 mm/s at 20% (OMTech), 200 at 30% (GetLaserQuote), 200 at 20% (Thunder, 40 W). Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false,
+  "tier": "starting_point",
+  "by": "RespawnDespair",
+  "board": null,
+  "measured_at": null,
+  "catalogued_at": "2026-12-31",
+  "result": null,
+  "derived_from": null,
+  "verified_by": []
+}

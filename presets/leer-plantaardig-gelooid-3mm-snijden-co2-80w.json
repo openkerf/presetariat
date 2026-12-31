@@ -1,0 +1,36 @@
+{
+  "id": "leer-plantaardig-gelooid-3mm-snijden-co2-80w",
+  "material": "Leer (plantaardig gelooid)",
+  "synonyms": [
+    "leather",
+    "veg-tan",
+    "veg-tan leather"
+  ],
+  "thickness_mm": 3,
+  "operation": "snijden",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 80,
+    "lens_mm": 50.8,
+    "tube_hours": null
+  },
+  "speed_mm_s": 15,
+  "power_percent": 70,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "A starting point out of published tables, not a measurement. Published: 18 mm/s at 28% (Monport, 80 W), 15 to 20 at 80 to 90% in 2 to 3 passes (OMTech, 40 to 60 W). Those two are far apart, so this lies between them. Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false,
+  "tier": "starting_point",
+  "by": "RespawnDespair",
+  "board": null,
+  "measured_at": null,
+  "catalogued_at": "2026-12-31",
+  "result": null,
+  "derived_from": null,
+  "verified_by": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "papier-0p3mm-snijden-co2-50w",
+  "material": "Papier",
+  "synonyms": [
+    "paper",
+    "kaartpapier"
+  ],
+  "thickness_mm": 0.3,
+  "operation": "snijden",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 50,
+    "lens_mm": 50.8,
+    "tube_hours": null
+  },
+  "speed_mm_s": 80,
+  "power_percent": 20,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "A starting point out of published tables, not a measurement. Published: 60 to 100 mm/s at 10 to 15% (Photo2Vector), 100 at 50% for thin card (Make Stuff Now, 50 W), 200 at 20% for 0.1 mm (Thunder, 60 W). Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false,
+  "tier": "starting_point",
+  "by": "RespawnDespair",
+  "board": null,
+  "measured_at": null,
+  "catalogued_at": "2026-12-31",
+  "result": null,
+  "derived_from": null,
+  "verified_by": []
+}

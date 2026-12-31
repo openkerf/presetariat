@@ -1,0 +1,36 @@
+{
+  "id": "leer-plantaardig-gelooid-2mm-graveren-vector-co2-50w",
+  "material": "Leer (plantaardig gelooid)",
+  "synonyms": [
+    "leather",
+    "veg-tan",
+    "veg-tan leather"
+  ],
+  "thickness_mm": 2,
+  "operation": "graveren-vector",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 50,
+    "lens_mm": 50.8,
+    "tube_hours": null
+  },
+  "speed_mm_s": 250,
+  "power_percent": 20,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "A starting point out of published tables, not a measurement. Published: 200 mm/s at 15% (Make Stuff Now, 50 W), 350 at 19% (Monport, 55 W), 500 at 18% (Thunder, 60 W). Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false,
+  "tier": "starting_point",
+  "by": "RespawnDespair",
+  "board": null,
+  "measured_at": null,
+  "catalogued_at": "2026-12-31",
+  "result": null,
+  "derived_from": null,
+  "verified_by": []
+}
