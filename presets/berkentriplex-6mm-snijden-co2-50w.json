@@ -1,0 +1,35 @@
+{
+  "id": "berkentriplex-6mm-snijden-co2-50w",
+  "material": "Berkentriplex",
+  "synonyms": [
+    "berken multiplex",
+    "birch plywood"
+  ],
+  "thickness_mm": 6,
+  "operation": "snijden",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 50,
+    "lens_mm": 50.8,
+    "tube_hours": null
+  },
+  "speed_mm_s": 6,
+  "power_percent": 85,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "A starting point out of published tables, not a measurement. Published: 5 mm/s at 80% for 6 mm softer wood (Make Stuff Now, 50 W), 8 to 12 at 70 to 90% (RedShift, 60 W). Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false,
+  "tier": "starting_point",
+  "by": "RespawnDespair",
+  "board": null,
+  "measured_at": null,
+  "catalogued_at": "2026-12-31",
+  "result": null,
+  "derived_from": null,
+  "verified_by": []
+}

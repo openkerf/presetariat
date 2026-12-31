@@ -13,12 +13,12 @@
     "lens_mm": 50.8,
     "tube_hours": null
   },
-  "speed_mm_s": 6,
-  "power_percent": 80,
+  "speed_mm_s": 8,
+  "power_percent": 85,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,
-  "note": "A starting point, not a measurement. Burn a test grid before you trust it: a tube, a lens and a sheet of plywood all differ.",
+  "note": "A starting point out of published tables, not a measurement. Published: 8 to 12 mm/s at 85 to 95% in 1 to 2 passes (OMTech, 80 to 100 W). Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
   "source": {
     "kind": "handmatig",
     "by": "presetariat-prefill"
@@ -28,7 +28,7 @@
   "by": "RespawnDespair",
   "board": null,
   "measured_at": null,
-  "catalogued_at": "2026-08-23",
+  "catalogued_at": "2026-12-31",
   "result": null,
   "derived_from": null,
   "verified_by": []

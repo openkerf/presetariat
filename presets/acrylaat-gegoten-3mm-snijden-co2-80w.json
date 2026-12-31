@@ -15,11 +15,11 @@
     "tube_hours": null
   },
   "speed_mm_s": 14,
-  "power_percent": 60,
+  "power_percent": 65,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,
-  "note": "A starting point, not a measurement. Burn a test grid before you trust it: a tube, a lens and a sheet of plywood all differ.",
+  "note": "A starting point out of published tables, not a measurement. Published for 60 to 80 W: 10 to 15 mm/s at 65 to 75% (OMTech). Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
   "source": {
     "kind": "handmatig",
     "by": "presetariat-prefill"
@@ -29,7 +29,7 @@
   "by": "RespawnDespair",
   "board": null,
   "measured_at": null,
-  "catalogued_at": "2026-08-23",
+  "catalogued_at": "2026-12-31",
   "result": null,
   "derived_from": null,
   "verified_by": []

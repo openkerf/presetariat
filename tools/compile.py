@@ -28,6 +28,18 @@ SCHEMA_VERSION = 2
 #: rather than derived, because "the first settings a stranger should be handed" is a
 #: judgement and not a query: one per common material, cutting before engraving.
 STARTER = [
+    "berkentriplex-3mm-snijden-co2-50w",
+    "berkentriplex-3mm-graveren-raster-co2-50w",
+    "berkentriplex-6mm-snijden-co2-50w",
+    "populieren-triplex-3mm-snijden-co2-50w",
+    "mdf-3mm-snijden-co2-50w",
+    "mdf-3mm-graveren-vector-co2-50w",
+    "acrylaat-gegoten-3mm-snijden-co2-50w",
+    "acrylaat-gegoten-3mm-graveren-vector-co2-50w",
+    "karton-2mm-snijden-co2-50w",
+    "papier-0p3mm-snijden-co2-50w",
+    "leer-plantaardig-gelooid-2mm-snijden-co2-50w",
+    "vilt-wol-3mm-snijden-co2-50w",
     "berkentriplex-3mm-snijden-co2-80w",
     "berkentriplex-3mm-graveren-raster-co2-80w",
     "berkentriplex-6mm-snijden-co2-80w",

@@ -13,11 +13,11 @@
     "tube_hours": null
   },
   "speed_mm_s": 300,
-  "power_percent": 35,
+  "power_percent": 20,
   "passes": 1,
   "air_assist": false,
   "focus_offset_mm": 0,
-  "note": "A starting point, not a measurement. Burn a test grid before you trust it: a tube, a lens and a sheet of plywood all differ.",
+  "note": "A starting point out of published tables, not a measurement. Published: 200 to 400 mm/s at 15 to 40% (OMTech, 80 to 100 W), 225 at 18% (Monport, 80 W). Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
   "source": {
     "kind": "handmatig",
     "by": "presetariat-prefill"
@@ -27,7 +27,7 @@
   "by": "RespawnDespair",
   "board": null,
   "measured_at": null,
-  "catalogued_at": "2026-08-23",
+  "catalogued_at": "2026-12-31",
   "result": null,
   "derived_from": null,
   "verified_by": []

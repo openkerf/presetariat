@@ -13,12 +13,12 @@
     "lens_mm": 50.8,
     "tube_hours": null
   },
-  "speed_mm_s": 30,
-  "power_percent": 35,
+  "speed_mm_s": 40,
+  "power_percent": 45,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,
-  "note": "A starting point, not a measurement. Burn a test grid before you trust it: a tube, a lens and a sheet of plywood all differ.",
+  "note": "A starting point out of published tables, not a measurement. Published for 50 W: 35 mm/s at 70% for 2 mm corrugated (Make Stuff Now), 40 to 100 at 30 to 70% for 3 mm (CTR Lasers). No table for 80 W found, so taken from those. Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
   "source": {
     "kind": "handmatig",
     "by": "presetariat-prefill"
@@ -28,7 +28,7 @@
   "by": "RespawnDespair",
   "board": null,
   "measured_at": null,
-  "catalogued_at": "2026-08-23",
+  "catalogued_at": "2026-12-31",
   "result": null,
   "derived_from": null,
   "verified_by": []

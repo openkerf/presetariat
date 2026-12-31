@@ -1,0 +1,36 @@
+{
+  "id": "vilt-wol-3mm-snijden-co2-50w",
+  "material": "Vilt (wol)",
+  "synonyms": [
+    "felt",
+    "wolvilt",
+    "wool felt"
+  ],
+  "thickness_mm": 3,
+  "operation": "snijden",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 50,
+    "lens_mm": 50.8,
+    "tube_hours": null
+  },
+  "speed_mm_s": 60,
+  "power_percent": 60,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "A starting point out of published tables, not a measurement. Published: 80 to 100 mm/s at 50 to 85% for 2 mm (RedShift, 60 W), 100 at 50% (Make Stuff Now, 50 W). Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false,
+  "tier": "starting_point",
+  "by": "RespawnDespair",
+  "board": null,
+  "measured_at": null,
+  "catalogued_at": "2026-12-31",
+  "result": null,
+  "derived_from": null,
+  "verified_by": []
+}

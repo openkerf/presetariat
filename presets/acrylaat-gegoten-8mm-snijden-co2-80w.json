@@ -15,11 +15,11 @@
     "tube_hours": null
   },
   "speed_mm_s": 4,
-  "power_percent": 90,
+  "power_percent": 85,
   "passes": 1,
   "air_assist": true,
   "focus_offset_mm": 0,
-  "note": "A starting point, not a measurement. Burn a test grid before you trust it: a tube, a lens and a sheet of plywood all differ.",
+  "note": "A starting point out of published tables, not a measurement. Published for 60 W: 3 mm/s at 90% for 10 mm (Thunder). No table for 80 W found, so taken from that one. Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
   "source": {
     "kind": "handmatig",
     "by": "presetariat-prefill"
@@ -29,7 +29,7 @@
   "by": "RespawnDespair",
   "board": null,
   "measured_at": null,
-  "catalogued_at": "2026-08-23",
+  "catalogued_at": "2026-12-31",
   "result": null,
   "derived_from": null,
   "verified_by": []

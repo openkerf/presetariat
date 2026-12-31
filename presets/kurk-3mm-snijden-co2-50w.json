@@ -1,0 +1,34 @@
+{
+  "id": "kurk-3mm-snijden-co2-50w",
+  "material": "Kurk",
+  "synonyms": [
+    "cork"
+  ],
+  "thickness_mm": 3,
+  "operation": "snijden",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 50,
+    "lens_mm": 50.8,
+    "tube_hours": null
+  },
+  "speed_mm_s": 25,
+  "power_percent": 30,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "A starting point out of published tables, not a measurement. Published: 20 to 40 mm/s at 20 to 30% (Tyvok), 30 at 25% for 60 to 80 W (1Laser); Thunder cuts it at 100 mm/s and 90% with 55 W. Cork darkens quickly. Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false,
+  "tier": "starting_point",
+  "by": "RespawnDespair",
+  "board": null,
+  "measured_at": null,
+  "catalogued_at": "2026-12-31",
+  "result": null,
+  "derived_from": null,
+  "verified_by": []
+}

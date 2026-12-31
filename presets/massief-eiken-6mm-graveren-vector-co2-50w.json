@@ -1,0 +1,36 @@
+{
+  "id": "massief-eiken-6mm-graveren-vector-co2-50w",
+  "material": "Massief eiken",
+  "synonyms": [
+    "oak",
+    "eikenhout",
+    "solid oak"
+  ],
+  "thickness_mm": 6,
+  "operation": "graveren-vector",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 50,
+    "lens_mm": 50.8,
+    "tube_hours": null
+  },
+  "speed_mm_s": 200,
+  "power_percent": 40,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "A starting point out of published tables, not a measurement. Published for hardwood: 150 to 250 mm/s at 30 to 50% (OMTech, 40 to 60 W), 200 at 60% (Make Stuff Now, 50 W). Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false,
+  "tier": "starting_point",
+  "by": "RespawnDespair",
+  "board": null,
+  "measured_at": null,
+  "catalogued_at": "2026-12-31",
+  "result": null,
+  "derived_from": null,
+  "verified_by": []
+}

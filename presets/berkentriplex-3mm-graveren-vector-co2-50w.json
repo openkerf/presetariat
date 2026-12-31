@@ -1,0 +1,35 @@
+{
+  "id": "berkentriplex-3mm-graveren-vector-co2-50w",
+  "material": "Berkentriplex",
+  "synonyms": [
+    "berken multiplex",
+    "birch plywood"
+  ],
+  "thickness_mm": 3,
+  "operation": "graveren-vector",
+  "machine": {
+    "laser_type": "co2-glass",
+    "power_watt": 50,
+    "lens_mm": 50.8,
+    "tube_hours": null
+  },
+  "speed_mm_s": 250,
+  "power_percent": 30,
+  "passes": 1,
+  "air_assist": true,
+  "focus_offset_mm": 0,
+  "note": "A starting point out of published tables, not a measurement. Published: 200 mm/s at 40% for softer wood (Make Stuff Now, 50 W), 250 at 25% (GetLaserQuote, 40 to 60 W). Burn a test grid before you trust it: a tube, a lens and a sheet of material all differ.",
+  "source": {
+    "kind": "handmatig",
+    "by": "presetariat-prefill"
+  },
+  "verified": false,
+  "tier": "starting_point",
+  "by": "RespawnDespair",
+  "board": null,
+  "measured_at": null,
+  "catalogued_at": "2026-12-31",
+  "result": null,
+  "derived_from": null,
+  "verified_by": []
+}
